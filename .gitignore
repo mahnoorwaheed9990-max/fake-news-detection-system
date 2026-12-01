@@ -1,0 +1,8 @@
+__pycache__/
+.venv/
+venv/
+*.pyc
+history.db
+model/*.joblib
+data/*.csv
+.DS_Store
